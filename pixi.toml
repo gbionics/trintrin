@@ -53,4 +53,4 @@ ycm-cmake-modules = "*"
 
 [package.run-dependencies]
 python = "*"
-yarp = ">=3.2"
+yarp = ">=3.2,<4.0.0"
